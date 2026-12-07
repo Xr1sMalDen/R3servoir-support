@@ -1,0 +1,21 @@
+name: Feature request
+description: Suggest an idea or an improvement (French welcome / le français est bienvenu)
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Your need
+      description: What are you trying to do, and what is missing or inconvenient today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested solution (optional)
+  - type: input
+    id: version
+    attributes:
+      label: R3servoir version (optional)
+      description: As shown in "About R3servoir"

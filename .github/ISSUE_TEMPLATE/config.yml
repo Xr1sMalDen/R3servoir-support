@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Support guide / Guide de support
+    url: https://github.com/Xr1sMalDen/R3servoir-support/blob/stable/SUPPORT.md
+    about: Read this first — what to check and what to include.
+  - name: Privacy policy / Politique de confidentialité
+    url: https://github.com/Xr1sMalDen/R3servoir-support/blob/stable/PRIVACY.md
+    about: R3servoir collects no data.
+  - name: Private contact by e-mail / Contact privé par e-mail
+    url: mailto:xr1s.malden2026@gmail.com
+    about: For anything you do not want to post publicly.

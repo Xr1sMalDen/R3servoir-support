@@ -1,0 +1,66 @@
+name: Bug report
+description: Something does not work as expected (French welcome / le français est bienvenu)
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Issues are **public**: remove any file name or path you want to keep private.
+        For anything personal, write to xr1s.malden2026@gmail.com instead.
+  - type: input
+    id: version
+    attributes:
+      label: R3servoir version
+      description: Exactly as shown in "About R3servoir" (menu → 🧐 About…)
+      placeholder: Version 2026.1.0 (Commit … - build …)
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      description: Apple menu → About This Mac
+      placeholder: macOS 26.1
+    validations:
+      required: true
+  - type: dropdown
+    id: folder
+    attributes:
+      label: Kind of folder involved
+      multiple: true
+      options:
+        - Local folder
+        - Cloud folder (Dropbox, Google Drive, OneDrive, iCloud Drive…)
+        - Network folder
+        - External drive
+        - Not folder-related
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. …
+        2. …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Activity log extract (optional)
+      description: If the log is enabled — 📄 View the activity log (⌘L). Remove private names and paths.
+      render: text
